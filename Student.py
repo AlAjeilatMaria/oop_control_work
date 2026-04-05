@@ -4,7 +4,6 @@ class Student:
         self._name = name    # Атрибут типу str
         self._age = age      # Атрибут типу int
 
-    #отримати ім'я
     def get_name(self):
         return self._name
 
